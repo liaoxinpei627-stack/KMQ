@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>金澤一個人散步計畫</title>
+  <meta name="theme-color" content="#d8bfa3" />
+  <style>
+    :root{
+      --bg:#fff8f0; --card:#ffffff; --ink:#3b2f2f; --muted:#7d6b63;
+      --line:#eadccc; --accent:#c58b5f; --accent2:#f3dfc7;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC",sans-serif;background:linear-gradient(#fff8f0,#f7efe7);color:var(--ink);line-height:1.55}
+    header{padding:28px 18px 18px;position:sticky;top:0;background:rgba(255,248,240,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    h1{font-size:25px;margin:0 0 4px}
+    .sub{font-size:14px;color:var(--muted)}
+    main{padding:16px 14px 80px;max-width:720px;margin:auto}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 6px 18px rgba(110,76,45,.08)}
+    h2{font-size:18px;margin:0 0 10px}
+    h3{font-size:16px;margin:14px 0 6px}
+    .pill{display:inline-block;background:var(--accent2);color:#6a4a35;border-radius:999px;padding:5px 10px;margin:3px 4px 3px 0;font-size:13px}
+    .day{border-left:5px solid var(--accent)}
+    ul{padding-left:20px;margin:8px 0}
+    a.btn{display:inline-block;text-decoration:none;color:#fff;background:var(--accent);padding:9px 12px;border-radius:12px;font-weight:700;margin:6px 5px 0 0;font-size:14px}
+    a.btn.secondary{background:#8b7b6d}
+    .tiny{font-size:12px;color:var(--muted)}
+    nav{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.94);border-top:1px solid var(--line);display:flex;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));z-index:8;overflow-x:auto}
+    nav a{flex:1;text-align:center;white-space:nowrap;text-decoration:none;color:#6a4a35;background:#f4e7da;border-radius:999px;padding:9px 10px;font-size:13px}
+    .check{list-style:none;padding-left:0}
+    .check li{padding:7px 0;border-bottom:1px dashed var(--line)}
+    .check li:last-child{border-bottom:0}
+
+    .expense-row{display:grid;grid-template-columns:1.1fr .8fr .8fr auto;gap:8px;margin:8px 0}
+    .expense-row input,.expense-row select{width:100%;padding:10px;border:1px solid var(--line);border-radius:12px;font-size:14px;background:#fff;color:var(--ink)}
+    .expense-row button,.smallbtn{border:0;border-radius:12px;background:#8b7b6d;color:#fff;padding:10px 12px;font-weight:700}
+    .smallbtn.accent{background:var(--accent)}
+    .totals{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+    .totalbox{background:#fff8f0;border:1px solid var(--line);border-radius:16px;padding:12px}
+    .totalbox b{display:block;font-size:20px;margin-top:3px}
+    .expense-list{margin-top:10px}
+    .expense-item{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding:9px 0;font-size:14px}
+    .expense-item span:first-child{flex:1}
+    .expense-item button{border:0;background:#eadccc;color:#6a4a35;border-radius:9px;padding:4px 8px}
+    .hint{background:#fff3df;border:1px solid #ecd3ae;border-radius:14px;padding:10px;margin:10px 0;font-size:13px;color:#6a4a35}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>金澤一個人散步計畫</h1>
+    <div class="sub">6/22–6/26｜住金澤站附近｜慢慢玩、好拍、雨天也有備案</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>快速入口</h2>
+      <span class="pill">從金澤站出發</span>
+      <span class="pill">一個人友善</span>
+      <span class="pill">可愛小物</span>
+      <span class="pill">雨天備案</span>
+      <br/>
+      <a class="btn" href="https://maps.google.com/?q=Kanazawa+Station" target="_blank">金澤站地圖</a>
+      <a class="btn secondary" href="https://maps.google.com/?q=KOKO+HOTEL+Kanazawa+Station" target="_blank">住宿附近</a>
+    </section>
+
+    <section id="d1" class="card day">
+      <h2>Day 1｜6/22 經典金澤</h2>
+      <h3>上午</h3>
+      <ul><li>近江町市場：海鮮丼、小吃、可樂餅</li></ul>
+      <h3>下午</h3>
+      <ul><li>金澤城公園 → 兼六園 → 21世紀美術館外圍</li></ul>
+      <h3>晚上</h3>
+      <ul><li>回金澤站 FORUS / 百番街，買水和隔天早餐</li></ul>
+      <a class="btn" href="https://maps.google.com/?q=Omicho+Market+Kanazawa" target="_blank">近江町市場</a>
+      <a class="btn" href="https://maps.google.com/?q=Kenrokuen+Garden" target="_blank">兼六園</a>
+      <p class="tiny">預算：¥3,500–7,000，吃海鮮丼會比較高。</p>
+    </section>
+
+    <section id="d2" class="card day">
+      <h2>Day 2｜6/23 茶屋街拍照日</h2>
+      <h3>上午</h3>
+      <ul><li>東茶屋街：金箔冰淇淋、和菓子、小店</li></ul>
+      <h3>下午</h3>
+      <ul><li>主計町茶屋街 → 尾山神社 → 香林坊/片町</li></ul>
+      <h3>小任務</h3>
+      <ul><li>買一張最像「金澤」的明信片</li></ul>
+      <a class="btn" href="https://maps.google.com/?q=Higashi+Chaya+District" target="_blank">東茶屋街</a>
+      <a class="btn" href="https://maps.google.com/?q=Oyama+Shrine+Kanazawa" target="_blank">尾山神社</a>
+      <p class="tiny">預算：¥4,000–8,000，看小物買多少。</p>
+    </section>
+
+    <section id="d3" class="card day">
+      <h2>Day 3｜6/24 雨天/可愛購物日</h2>
+      <h3>行程</h3>
+      <ul>
+        <li>睡晚一點，金澤站附近早餐</li>
+        <li>Kanazawa FORUS：寶可夢中心、扭蛋、服飾</li>
+        <li>金澤百番街：伴手禮、和菓子、金箔小物</li>
+        <li>咖啡店坐下來整理照片</li>
+      </ul>
+      <a class="btn" href="https://maps.google.com/?q=Kanazawa+FORUS" target="_blank">FORUS</a>
+      <a class="btn" href="https://maps.google.com/?q=Kanazawa+Hyakubangai" target="_blank">金澤百番街</a>
+      <p class="tiny">預算：¥4,000–10,000，這天最容易買太多。</p>
+    </section>
+
+    <section id="d4" class="card day">
+      <h2>Day 4｜6/25 二選一</h2>
+      <h3>A. 白川鄉一日遊</h3>
+      <ul><li>最有旅行感，適合拍照，但交通費較高。</li></ul>
+      <a class="btn" href="https://maps.google.com/?q=Shirakawa-go" target="_blank">白川鄉</a>
+      <h3>B. 金澤省錢深度</h3>
+      <ul><li>長町武家屋敷跡 → 21世紀美術館 → 咖啡店</li></ul>
+      <a class="btn secondary" href="https://maps.google.com/?q=Nagamachi+Samurai+District" target="_blank">長町武家屋敷</a>
+      <p class="tiny">A 預算約 ¥9,000–12,000；B 約 ¥3,500–7,000。</p>
+    </section>
+
+    <section id="d5" class="card day">
+      <h2>Day 5｜6/26 收尾採買＋晚餐</h2>
+      <h3>白天</h3>
+      <ul><li>補買伴手禮、整理行李、再去喜歡的街區二刷</li></ul>
+      <h3>晚上</h3>
+      <ul><li>男友下課後：迴轉壽司 / 金澤咖哩 / 居酒屋 / 燒肉</li></ul>
+      <a class="btn" href="https://maps.google.com/?q=Kanazawa+Station+Souvenir" target="_blank">伴手禮</a>
+      <p class="tiny">預算：¥5,000–12,000，主要看晚餐和伴手禮。</p>
+    </section>
+
+
+    <section id="money" class="card">
+      <h2>記帳小本本</h2>
+      <div class="hint">輸入金額後會自動加總，資料會存在這支手機的瀏覽器裡。換手機或清除瀏覽資料就會不見。</div>
+      <div class="expense-row">
+        <input id="itemName" placeholder="項目，例如海鮮丼" />
+        <input id="itemAmount" type="number" inputmode="numeric" placeholder="金額" />
+        <select id="itemCurrency">
+          <option value="JPY">¥ 日圓</option>
+          <option value="TWD">NT$ 台幣</option>
+        </select>
+        <button onclick="addExpense()">新增</button>
+      </div>
+      <div class="expense-row">
+        <select id="itemDay">
+          <option value="6/22">6/22</option>
+          <option value="6/23">6/23</option>
+          <option value="6/24">6/24</option>
+          <option value="6/25">6/25</option>
+          <option value="6/26">6/26</option>
+          <option value="其他">其他</option>
+        </select>
+        <select id="itemCat">
+          <option value="吃飯">吃飯</option>
+          <option value="交通">交通</option>
+          <option value="門票">門票</option>
+          <option value="購物">購物</option>
+          <option value="咖啡甜點">咖啡甜點</option>
+          <option value="其他">其他</option>
+        </select>
+        <button class="smallbtn accent" onclick="exportExpenses()">複製紀錄</button>
+        <button class="smallbtn" onclick="clearExpenses()">清空</button>
+      </div>
+
+      <div class="totals">
+        <div class="totalbox">日圓總計 <b id="jpyTotal">¥0</b></div>
+        <div class="totalbox">台幣總計 <b id="twdTotal">NT$0</b></div>
+      </div>
+      <p class="tiny">台幣換算先用 ¥1 ≈ NT$0.22 粗估，可以在程式碼裡改匯率。</p>
+      <div id="expenseList" class="expense-list"></div>
+    </section>
+
+    <section id="rain" class="card">
+      <h2>雨天備案</h2>
+      <ul class="check">
+        <li>Kanazawa FORUS：離住宿近，最安全</li>
+        <li>金澤百番街：伴手禮、吃飯、躲雨</li>
+        <li>21世紀美術館：室內慢慢看</li>
+        <li>咖啡店：整理照片、寫明信片</li>
+      </ul>
+    </section>
+
+    <section id="safe" class="card">
+      <h2>安全小提醒</h2>
+      <ul class="check">
+        <li>晚上不要走太偏僻河邊或巷子。</li>
+        <li>每天回住宿前先買好水、早餐、雨具。</li>
+        <li>行動電源、護照影本、交通卡放固定位置。</li>
+        <li>回飯店迷路就直接 Google Maps 導航到 Kanazawa Station。</li>
+      </ul>
+    </section>
+  </main>
+
+  <nav>
+    <a href="#d1">6/22</a>
+    <a href="#d2">6/23</a>
+    <a href="#d3">6/24</a>
+    <a href="#d4">6/25</a>
+    <a href="#d5">6/26</a>
+    <a href="#money">記帳</a>
+    <a href="#rain">雨天</a>
+  </nav>
+
+<script>
+  const RATE = 0.22;
+  let expenses = JSON.parse(localStorage.getItem("kanazawaExpenses") || "[]");
+
+  function saveExpenses(){
+    localStorage.setItem("kanazawaExpenses", JSON.stringify(expenses));
+  }
+
+  function addExpense(){
+    const name = document.getElementById("itemName").value.trim() || "未命名";
+    const amount = Number(document.getElementById("itemAmount").value);
+    const currency = document.getElementById("itemCurrency").value;
+    const day = document.getElementById("itemDay").value;
+    const cat = document.getElementById("itemCat").value;
+    if(!amount || amount <= 0){
+      alert("先輸入金額！");
+      return;
+    }
+    expenses.push({name, amount, currency, day, cat, time:new Date().toLocaleString("zh-TW")});
+    document.getElementById("itemName").value = "";
+    document.getElementById("itemAmount").value = "";
+    saveExpenses();
+    renderExpenses();
+  }
+
+  function deleteExpense(index){
+    expenses.splice(index,1);
+    saveExpenses();
+    renderExpenses();
+  }
+
+  function clearExpenses(){
+    if(confirm("確定要清空所有記帳嗎？")){
+      expenses = [];
+      saveExpenses();
+      renderExpenses();
+    }
+  }
+
+  function exportExpenses(){
+    const text = expenses.map(e => `${e.day}｜${e.cat}｜${e.name}｜${e.currency} ${e.amount}`).join("\n");
+    const totalJPY = expenses.reduce((sum,e)=> sum + (e.currency==="JPY" ? e.amount : e.amount/RATE),0);
+    const totalTWD = expenses.reduce((sum,e)=> sum + (e.currency==="TWD" ? e.amount : e.amount*RATE),0);
+    const finalText = `金澤記帳\n${text}\n\n日圓粗估：¥${Math.round(totalJPY).toLocaleString()}\n台幣粗估：NT$${Math.round(totalTWD).toLocaleString()}`;
+    navigator.clipboard.writeText(finalText).then(()=>alert("已複製記帳紀錄！")).catch(()=>alert(finalText));
+  }
+
+  function renderExpenses(){
+    const list = document.getElementById("expenseList");
+    const totalJPY = expenses.reduce((sum,e)=> sum + (e.currency==="JPY" ? e.amount : e.amount/RATE),0);
+    const totalTWD = expenses.reduce((sum,e)=> sum + (e.currency==="TWD" ? e.amount : e.amount*RATE),0);
+    document.getElementById("jpyTotal").textContent = "¥" + Math.round(totalJPY).toLocaleString();
+    document.getElementById("twdTotal").textContent = "NT$" + Math.round(totalTWD).toLocaleString();
+    if(expenses.length === 0){
+      list.innerHTML = '<p class="tiny">還沒有紀錄，第一筆可以從午餐開始。</p>';
+      return;
+    }
+    list.innerHTML = expenses.map((e,i)=>`
+      <div class="expense-item">
+        <span>${e.day}｜${e.cat}｜${e.name}</span>
+        <b>${e.currency==="JPY" ? "¥" : "NT$"}${Number(e.amount).toLocaleString()}</b>
+        <button onclick="deleteExpense(${i})">刪</button>
+      </div>
+    `).join("");
+  }
+  renderExpenses();
+</script>
+
+</body>
+</html>
